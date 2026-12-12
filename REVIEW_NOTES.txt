@@ -1,0 +1,17 @@
+Ezz El Arab Market - Admin Review Update
+
+Changes in this delivery:
+- Added a shared Bootstrap 5 RTL admin navigation bar to the existing admin pages.
+- Added Home and Back controls, responsive navigation, quick links to available admin modules, and logout.
+- Added Bootstrap alert styling for success/error/validation messages.
+- Improved stock movement history with search, movement type, and date filters.
+- Added clear Arabic labels for incoming/outgoing stock movements and formatted quantities.
+- Tightened manual stock-in/out validation: inactive products/variants cannot be used, and quantities are limited to 3 decimal places.
+- Kept the existing purchase, return, and stock movement data model and workflows intact.
+
+Important:
+- The original .env file is intentionally not included. Keep your local .env file and database credentials private.
+- No database migrations were added in this update.
+- PHP syntax checks passed and Laravel route:list loaded successfully.
+- Full PHPUnit tests and Blade view compilation could not run in this environment because PHP extensions DOM, mbstring, and xmlwriter are missing.
+- This is an administration/navigation and stock workflow review pass, not yet a complete audit of every accounting edge case.
